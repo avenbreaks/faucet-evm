@@ -4,6 +4,10 @@ Public faucet app with a clean card-based UI (Uniswap-inspired), built using Tan
 
 This project sends native `LGM` directly from a faucet wallet through RPC.
 
+## Preview
+
+![LGM Faucet UI](public/Screenshot_faucet.png)
+
 ## Features
 
 - Centered faucet card UI with shadcn/ui components
